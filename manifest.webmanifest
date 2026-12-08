@@ -1,0 +1,17 @@
+{
+  "name": "산악날씨",
+  "short_name": "산악날씨",
+  "description": "지도에서 산을 고르면 고도 보정 예보와 산행 주의 신호를 보여주는 산악 날씨 앱",
+  "lang": "ko",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#1d4f6e",
+  "theme_color": "#1d4f6e",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

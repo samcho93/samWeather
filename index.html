@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>산악날씨</title>
+<meta name="theme-color" content="#1d4f6e">
+<meta name="description" content="지도에서 산을 고르면 고도 보정 예보와 산행 주의 신호를 보여주는 산악 날씨 앱">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="산악날씨">
+<link rel="stylesheet" href="vendor/leaflet/leaflet.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <div id="mapWrap">
+    <div id="map" role="application" aria-label="지도"></div>
+    <form id="searchForm" class="search" role="search" autocomplete="off">
+      <input id="q" type="search" enterkeyhint="search" placeholder="산 이름 검색 (예: 설악산, 한라산)" aria-label="산 이름 검색">
+      <button type="submit" id="searchBtn">검색</button>
+    </form>
+    <ul id="results" hidden></ul>
+    <button id="locate" type="button" aria-label="내 위치로 이동">◎</button>
+  </div>
+
+  <div id="panel">
+    <button id="install" type="button" hidden>홈 화면에 앱으로 설치</button>
+
+    <div class="chips-block">
+      <div class="chips-title">즐겨찾기</div>
+      <div class="chips" id="favs"><span class="empty">별(★)을 눌러 자주 가는 산을 저장하세요.</span></div>
+    </div>
+    <div class="chips-block">
+      <div class="chips-title">주요 산</div>
+      <div class="chips" id="presets"></div>
+    </div>
+
+    <div id="weather" aria-live="polite">
+      <div class="placeholder">
+        <p><b>산 이름을 검색</b>하거나 <b>지도를 눌러</b> 지점을 고르면 예보가 여기에 표시됩니다.</p>
+        <p class="note">기온은 고도 보정, 바람은 10 m 높이 기준이며 격자 예보라 능선·정상부 실제 기상과 다를 수 있어요.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="vendor/leaflet/leaflet.js"></script>
+<script src="weather.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
